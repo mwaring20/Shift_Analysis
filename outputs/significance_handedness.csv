@@ -1,0 +1,9 @@
+group,metric,n_players,mean_delta,t_stat,p_value,significant,bat_side
+L,BABIP,64,-0.0041,-0.891,0.3765,False,Left
+L,wOBA,64,-0.0057,-1.499,0.1387,False,Left
+L,wRC+,64,-3.6484,-1.466,0.1477,False,Left
+L,GB%,64,-0.008,-1.508,0.1366,False,Left
+R,BABIP,105,-0.0026,-0.787,0.433,False,Right
+R,wOBA,105,-0.0047,-1.451,0.1498,False,Right
+R,wRC+,105,-4.481,-2.027,0.0452,True,Right
+R,GB%,105,-0.0016,-0.369,0.7128,False,Right

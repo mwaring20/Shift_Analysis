@@ -1,0 +1,13 @@
+group,metric,n_players,mean_delta,t_stat,p_value,significant
+High Pull,BABIP,37,0.0088,1.478,0.1482,False
+High Pull,wOBA,37,-0.0002,-0.036,0.9712,False
+High Pull,wRC+,37,-1.2297,-0.334,0.7402,False
+High Pull,GB%,37,-0.0084,-1.042,0.3046,False
+Low Pull,BABIP,27,-0.0075,-1.191,0.2444,False
+Low Pull,wOBA,27,-0.0075,-1.392,0.1758,False
+Low Pull,wRC+,27,-6.0,-1.667,0.1075,False
+Low Pull,GB%,27,-0.0031,-0.385,0.7033,False
+Mid Pull,BABIP,128,-0.0031,-1.041,0.2999,False
+Mid Pull,wOBA,128,-0.0043,-1.533,0.1278,False
+Mid Pull,wRC+,128,-3.6133,-1.886,0.0616,False
+Mid Pull,GB%,128,-0.0016,-0.441,0.6598,False
